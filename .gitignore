@@ -1,0 +1,6 @@
+__pycache__
+chroma_db
+*.faiss
+*.pdf
+*.pkl
+key.py
